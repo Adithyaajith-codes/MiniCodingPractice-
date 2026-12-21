@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "description": "Given a list of integers `nums` and an integer `target`, return the indices of the two numbers such that they add up to `target`.",
+    "function_name": "two_sum",
+    "starter_code": "def two_sum(nums, target):\n    # Write your solution here\n    pass",
+    "test_cases": [
+      {"input": [[2, 7, 11, 15], 9], "expected": [0, 1]},
+      {"input": [[3, 2, 4], 6], "expected": [1, 2]},
+      {"input": [[3, 3], 6], "expected": [0, 1]}
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Valid Palindrome",
+    "difficulty": "Easy",
+    "description": "Given a string `s`, return `True` if it is a palindrome (ignoring spaces and case), or `False` otherwise.",
+    "function_name": "is_palindrome",
+    "starter_code": "def is_palindrome(s):\n    # Write your solution here\n    pass",
+    "test_cases": [
+      {"input": ["racecar"], "expected": true},
+      {"input": ["hello"], "expected": false},
+      {"input": ["Madam"], "expected": true}
+    ]
+  }
+]
